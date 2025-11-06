@@ -1,0 +1,118 @@
+/* Light theme Business Overview styles */
+.business-overview-light {
+  background: #f8fafc;
+  min-height: 100vh;
+  color: #1e293b;
+}
+
+/* Override main content background for light theme */
+.main-content.full-width.light-theme {
+  background: #f8fafc;
+}
+
+/* Clean card styles */
+.clean-card {
+  background: white !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06) !important;
+  transition: all 0.3s ease;
+}
+
+.clean-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07), 0 10px 15px rgba(0, 0, 0, 0.1) !important;
+  transform: translateY(-2px);
+}
+
+/* Stat cards with subtle colors */
+.stat-card-light {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+.stat-card-light .MuiCardContent-root {
+  position: relative;
+  z-index: 1;
+}
+
+/* Progress bars */
+.custom-progress-light {
+  height: 6px !important;
+  border-radius: 3px !important;
+  background-color: #e2e8f0 !important;
+}
+
+.custom-progress-light .MuiLinearProgress-bar {
+  background-color: #3b82f6 !important;
+  border-radius: 3px !important;
+}
+
+/* Activity items */
+.activity-item-light {
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease;
+  padding: 12px;
+}
+
+.activity-item-light:hover {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Quick action buttons */
+.quick-action-btn-light {
+  border-radius: 8px !important;
+  padding: 12px 16px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+.quick-action-btn-light:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Pending invoices alert */
+.pending-alert-light {
+  background: #ecfdf5 !important;
+  border: 1px solid #a7f3d0 !important;
+  border-radius: 8px !important;
+}
+
+/* Responsive design for light theme */
+@media (max-width: 768px) {
+  .business-overview-light {
+    padding: 16px;
+  }
+
+  .clean-card {
+    margin-bottom: 16px;
+  }
+}
+
+/* Animation for loading states */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.business-overview-light .MuiCard-root {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.business-overview-light .MuiGrid-item:nth-child(1) .MuiCard-root { animation-delay: 0.1s; }
+.business-overview-light .MuiGrid-item:nth-child(2) .MuiCard-root { animation-delay: 0.2s; }
+.business-overview-light .MuiGrid-item:nth-child(3) .MuiCard-root { animation-delay: 0.3s; }
+.business-overview-light .MuiGrid-item:nth-child(4) .MuiCard-root { animation-delay: 0.4s; }

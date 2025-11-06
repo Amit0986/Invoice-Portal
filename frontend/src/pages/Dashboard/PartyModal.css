@@ -1,0 +1,88 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(40, 40, 40, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.party-modal-content {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  padding: 32px 28px;
+  max-width: 700px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 0.3s;
+  position: relative;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.modal-content h2 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 24px;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+
+.modal-close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.modal-close-button:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.edit-party {
+    border: 2px dashed #3498db !important;
+    padding: 15px !important;
+    cursor: pointer !important;
+    color: #34495e !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    border-radius: 15px !important;
+    width: 100% !important;
+    max-width: 600px !important;
+    margin: 30px auto 0 !important;
+    background: #ecf0f1 !important;
+    transition: all 0.3s ease !important;
+    font-size: 0.95rem !important;
+    /* position: relative; */
+    overflow: hidden !important;
+}
+
+.edit-party:hover {
+  border-color: #2980b9 !important;
+  background: #d5dbdb !important;
+  transform: scale(1.05) !important;
+  box-shadow: 0 8px 20px rgba(52, 152, 219, 0.3) !important;
+}
